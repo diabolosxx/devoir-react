@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+.entete {
+    background-image: url('./img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+
+}
+hr{
+    color: rgb(12, 24, 246);
+    border: 2px solid rgb(0, 0, 255);
+    margin: auto;
+    
+}
+.box-survol:hover {
+        background-color: #efefef;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+    
+}
+.boutton-survol:hover {
+    opacity: 0.8;
+    
+    
+}
+.reseau-survol:hover {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+li:hover {
+      font-weight: bold;
+}
+
+* {
+    font-family: 'Nunito Sans', sans-serif;
+} 
+h1, h2, h3, h4, h5, h6 {
+    font-weight: bold;
+}
+.nav-link:focus {
+    text-decoration: underline;
+    font-weight: bold;
+
+}
+.nav-link:hover {
+    text-decoration: underline;
+   
+}
